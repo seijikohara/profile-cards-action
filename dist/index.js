@@ -17705,7 +17705,7 @@ function renderBadge(label, icon, theme) {
 		y: 20.5
 	}, textNode(label)));
 }
-// node_modules/.pnpm/simple-icons@16.38.0/node_modules/simple-icons/index.mjs
+// node_modules/.pnpm/simple-icons@16.38.1/node_modules/simple-icons/index.mjs
 var simple_icons_exports = /* @__PURE__ */ __exportAll({
 	si1001tracklists: () => si1001tracklists,
 	si1and1: () => si1and1,
@@ -40139,9 +40139,9 @@ const siMarko = {
 	get svg() {
 		return c + "Marko" + t + this.path + a;
 	},
-	path: "M15.4 5.46h-3.39l-2.3 3.77L7.4 5.46H4l-4 6.55 4 6.53h3.39l-4-6.54L5.7 8.23 8.01 12h3.39l2.31-3.78L16.03 12l-4.01 6.54h3.39l4-6.54zm4.6 0h-3.39l4 6.54-4.01 6.54h3.39L24 12z",
-	source: "https://github.com/marko-js/website/blob/c03b8229e8fe8e01fde6c0772bc1cb0ceae9be05/src/logos/marko.svg",
-	hex: "2596BE"
+	path: "M5.0205 9.7555a.45.45 0 0 0 0-.4565L3.4434 6.5946a.2421.2421 0 0 0-.4288 0L.0612 11.7752a.457.457 0 0 0 0 .4565l3.5828 6.1421a.457.457 0 0 0 .4012.2282h3.0434a.3036.3036 0 0 0 .2628-.4634l-3.5967-6.1421Zm2.8635 2.2479h3.32a.462.462 0 0 0 .4012-.2351l1.1136-2.0128c.083-.1383.0761-.3113 0-.4565l-1.577-2.6975a.2421.2421 0 0 0-.4289 0L9.5371 8.6972l-1.7984-3.071a.457.457 0 0 0-.3942-.2282H4.308a.3043.3043 0 0 0-.2628.4634l3.4445 5.9138a.47.47 0 0 0 .4012.2282Zm7.4217-.0069-3.5829 6.1421c-.1176.2075.0277.4565.2628.4565h3.0572a.453.453 0 0 0 .3943-.2282l3.5967-6.1352c.083-.1383.083-.3182 0-.4634l-3.5967-6.1421a.457.457 0 0 0-.3943-.2282h-3.0572a.3043.3043 0 0 0-.2628.4634zm1.6046-6.5985h3.0503c.166 0 .3113.0899.3943.2282l3.5828 6.1421c.083.1383.083.3182 0 .4634l-3.5828 6.1352a.457.457 0 0 1-.3943.2282h-3.0503a.3043.3043 0 0 1-.2697-.4565l3.5829-6.1421-3.5829-6.1351c-.1176-.2075.0277-.4634.2697-.4634",
+	source: "https://github.com/marko-js/website/blob/c6f06d9dcda664895c4699023d30dfa54816f87b/public/assets/logomark-black.svg",
+	hex: "CC0067"
 };
 const siMarriott = {
 	title: "Marriott",
@@ -42114,10 +42114,10 @@ const siNetlify = {
 	get svg() {
 		return c + "Netlify" + t + this.path + a;
 	},
-	path: "M6.49 19.04h-.23L5.13 17.9v-.23l1.73-1.71h1.2l.15.15v1.2L6.5 19.04ZM5.13 6.31V6.1l1.13-1.13h.23L8.2 6.68v1.2l-.15.15h-1.2L5.13 6.31Zm9.96 9.09h-1.65l-.14-.13v-3.83c0-.68-.27-1.2-1.1-1.23-.42 0-.9 0-1.43.02l-.07.08v4.96l-.14.14H8.9l-.13-.14V8.73l.13-.14h3.7a2.6 2.6 0 0 1 2.61 2.6v4.08l-.13.14Zm-8.37-2.44H.14L0 12.82v-1.64l.14-.14h6.58l.14.14v1.64l-.14.14Zm17.14 0h-6.58l-.14-.14v-1.64l.14-.14h6.58l.14.14v1.64l-.14.14ZM11.05 6.55V1.64l.14-.14h1.65l.14.14v4.9l-.14.14h-1.65l-.14-.13Zm0 15.81v-4.9l.14-.14h1.65l.14.13v4.91l-.14.14h-1.65l-.14-.14Z",
-	source: "https://www.netlify.com/press/",
-	hex: "00C7B7",
-	guidelines: "https://www.netlify.com/press/"
+	path: "m9.793 12.405 10.299 3.13c.347.106.561.053.775-.161l2.943-2.916a.616.616 0 0 0 0-.91l-2.943-2.915c-.214-.214-.428-.268-.776-.161l-10.298 3.13c-.428.133-.428.668 0 .802m-1.846 1.391L7.92 19.36c0 .562.107.855.374 1.123l3.29 3.316c.268.268.589.268.83 0l2.835-2.835c.268-.267.268-.562 0-.83l-6.607-6.606c-.294-.295-.695-.134-.695.267m0-3.585c-.027.402.401.562.696.268l6.607-6.607c.267-.268.267-.589 0-.83L12.415.18c-.24-.24-.562-.24-.83 0l-3.29 3.317c-.267.267-.374.481-.374.83zm-4.092 5.03c-.268.268-.562.268-.83 0L.19 12.405c-.267-.24-.267-.562 0-.83L3.025 8.74c.268-.267.562-.267.83 0l2.835 2.835c.267.268.267.589 0 .83z",
+	source: "https://www.netlify.com/about/#brand-assets",
+	hex: "000000",
+	guidelines: "https://www.netlify.com/about/#brand-assets"
 };
 const siNette = {
 	title: "Nette",
@@ -57737,7 +57737,7 @@ const DEFAULT_LAYOUT = "split";
 */
 const COMBINED_FILE_STEM = "cards";
 /**
-* @license lucide v1.76.0 - ISC
+* @license lucide v1.82.0 - ISC
 *
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
